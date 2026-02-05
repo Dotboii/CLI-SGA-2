@@ -1,0 +1,5 @@
+ user1@gmail.com
+invalid-email@domain
+hello@world.net
+test_user@company.com
+broken.email.com

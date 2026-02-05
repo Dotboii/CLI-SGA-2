@@ -1,0 +1,8 @@
+Log Summary Report - Generated on Tue Feb 10 17:53:23 UTC 2026
+------------------------------------------
+Source File: system.log
+Total Entries: 4
+INFO messages: 1
+WARNING messages: 1
+ERROR messages: 2
+Most Recent Error: 2025-01-12 10:17:10 ERROR Network timeout

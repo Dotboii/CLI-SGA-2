@@ -1,0 +1,5 @@
+12345@site.com
+admin123@yahoo.com
+onlyletters@domain.com
+user1@gmail.com
+user2@hotmail.com

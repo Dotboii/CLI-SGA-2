@@ -1,0 +1,11 @@
+ user1@gmail.com
+admin123@yahoo.com
+user1@gmail.com
+invalid-email@domain
+hello@world.net
+test_user@company.com
+user2@hotmail.com
+broken.email.com
+user2@hotmail.com
+12345@site.com
+onlyletters@domain.com

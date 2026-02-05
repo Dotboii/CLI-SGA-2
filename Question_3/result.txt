@@ -1,0 +1,11 @@
+--- Students who Passed in ALL subjects ---
+Rahul (Roll: 101)
+Priya (Roll: 104)
+
+--- Students who Failed in exactly ONE subject ---
+Sneha (Roll: 102)
+Vikram (Roll: 105)
+
+--- Summary ---
+Passed All: 2
+Failed Exactly One: 2
